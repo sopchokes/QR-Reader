@@ -20,12 +20,6 @@ Decode QR codes from image files or directly from any area of your screen — ac
 
 ---
 
-## Screenshots
-
-> Launch the app, open a QR image or click **Capture on Screen**, drag over any QR code on your desktop, and the result appears instantly.
-
----
-
 ## Tech Stack
 
 | Layer            | Technology                                                               |
