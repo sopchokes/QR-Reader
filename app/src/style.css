@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  --color-brand-teal: #0f766e;
+  --color-brand-green: #22c55e;
+  --color-brand-cyan: #22d3ee;
+  --color-slate-950: #020617;
+  --color-slate-900: #0f172a;
+}
+
+/* Smooth scrolling, antialiasing, dark theme */
+:root {
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Custom scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1e40af33 transparent;
+}
+
+/* The capture overlay window – transparent background, no body paint */
+html.overlay-mode,
+html.overlay-mode body {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Overlay root fill */
+.overlay-root {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.25);
+  cursor: crosshair;
+  user-select: none;
+}
+
+/* Selection rectangle darken effect outside the crop box */
+.overlay-selection {
+  position: fixed;
+  border-radius: 0.5rem;
+  border: 2px solid rgba(56, 189, 248, 0.95);
+  box-shadow:
+    0 0 0 1px rgba(2, 6, 23, 0.8),
+    0 0 0 9999px rgba(2, 6, 23, 0.55);
+}
+
+/* Selection rectangle overlay on top of image */
+.selection-rect {
+  position: absolute;
+  border-radius: 0.5rem;
+  border: 2px solid rgba(34, 211, 238, 0.95);
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.7),
+    0 0 0 1px rgba(56, 189, 248, 0.8) inset,
+    0 0 0 9999px rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(1.5px);
+}
